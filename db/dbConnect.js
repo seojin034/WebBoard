@@ -9,9 +9,8 @@ const dbConfig = {
     host: process.env.DBHOST,
     user: process.env.DBUSER,
     password: process.env.DBPASSWD,
-    database: process.env.DBPASSWD,
     database: process.env.DATABASE,
-    connectionlimit: 5
+    connectionLimit: 5
 };
 
 // 데이터베이스 연결 풀 생성
